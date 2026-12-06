@@ -11,6 +11,19 @@ I build full-stack products, cloud-native systems and self-hosted infrastructure
 [![XERJ Corpus Hub](https://img.shields.io/badge/XERJ_Corpus_Hub-Contributor-161616?style=flat-square&labelColor=0B0B0B&logo=databricks&logoColor=FF3621)](https://hub.xerj.org/contributors/junaydirfan)
 [![Credly](https://img.shields.io/badge/Credly-Cybersecurity_Defense_Analyst-161616?style=flat-square&labelColor=0B0B0B&logo=credly&logoColor=FF6B00)](https://www.credly.com/badges/7b0a661d-7f48-4660-9e21-f0583b73044b/public_url)
 
+## What I'm building
+
+<p align="left">
+  <a href="https://github.com/junaydirfan/hark"><img src="https://raw.githubusercontent.com/junaydirfan/hark/master/assets/readme/hero.svg" alt="hark: podcasts in your terminal" width="760"></a>
+</p>
+
+- **[hark](https://github.com/junaydirfan/hark)**: podcasts in your terminal. Any public feed, its own audio engine, about 13 MB of memory and 0% CPU while paused. No account. `cargo install hark-podcasts`
+- **[trill](https://github.com/junaydirfan/trill)**: Spotify in your terminal, playing through Spotify's own player. About 17 MB, nothing running while idle. `cargo install trill`
+
+Both are written in Rust with [ratatui](https://ratatui.rs) and run on Linux, macOS and Windows.
+
+---
+
 <p align="left">
   <a href="https://github.com/junaydirfan/cachyos-dotfiles">
     <img src="https://raw.githubusercontent.com/junaydirfan/cachyos-dotfiles/main/docs/screenshots/fastfetch.svg" alt="fastfetch on CachyOS" width="760">
